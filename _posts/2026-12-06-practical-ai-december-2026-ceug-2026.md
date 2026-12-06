@@ -3,8 +3,8 @@ layout: post
 title: "Practical AI - December 2026"
 date: 2026-12-05 12:00:00 -0000
 permalink: /ceug2026-practical-ai
-categories: [CEUG, Presentations, AI]
-tags: [CEUG, Presentations, Practical AI]
+categories: [CEUG, Presentations, AI, PrairieDevCon]
+tags: [CEUG, Presentations, Practical AI, PrairieDevCon]
 excerpt: "Slides from my Practical AI - December 2026 presentation at CEUG 2026 in Vancouver (updated from PrairieDevCon Winnipeg 2026)."
 ---
 
